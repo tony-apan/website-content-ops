@@ -37,14 +37,14 @@
   "source_package_only": true,
   "included_in_mother": "source-only",
   "source_scope": "sub-libraries/website-content-ops",
-  "source_commit": "805244b59f8226aa86b4dcd33c7729b19dfb77f9",
+  "source_commit": "c9bf7a74b514e58173b502acae0eb8dabfc617d7",
   "source_dirty": false,
   "source_selected_dirty": false,
   "source_commit_rebuildable": true,
   "source_snapshot_kind": "source-commit",
   "source_provenance": {
     "schema": "git-file-provenance/v1",
-    "source_commit": "805244b59f8226aa86b4dcd33c7729b19dfb77f9",
+    "source_commit": "c9bf7a74b514e58173b502acae0eb8dabfc617d7",
     "source_scope": "sub-libraries/website-content-ops",
     "commit_rebuildable": true,
     "selected_file_count": 114,
@@ -64,11 +64,11 @@
       {
         "path": "ADAPTERS/README.md",
         "repository_path": "sub-libraries/website-content-ops/ADAPTERS/README.md",
-        "sha256": "08c577ecb6d96c2c1a32e3848d5cc641caea3557295eb64429793910912ecaa7",
+        "sha256": "b53f6cb3aa69c0add287aa8fdb6f159b647b51d0f057bfa30ac255d1869efcd3",
         "git_state": "committed",
         "commit_bound": true,
-        "commit_blob": "48d94b6de153c28d86699be4a522a229085c5f35",
-        "commit_sha256": "08c577ecb6d96c2c1a32e3848d5cc641caea3557295eb64429793910912ecaa7"
+        "commit_blob": "c854ebfd80cc35efdc5865311fcd2a28ffea3c47",
+        "commit_sha256": "b53f6cb3aa69c0add287aa8fdb6f159b647b51d0f057bfa30ac255d1869efcd3"
       },
       {
         "path": "ADAPTERS/_template.md",
@@ -406,11 +406,11 @@
       {
         "path": "CHANGELOG.md",
         "repository_path": "sub-libraries/website-content-ops/CHANGELOG.md",
-        "sha256": "ea9c0b8361e8fb8160673321e36302b66a66f683dc82db9e172b8b090f5266a8",
+        "sha256": "7d4c2bc2f1d4a7dcaa5bcf726aae13d68f560b88b35e4138cef502d096eb88cb",
         "git_state": "committed",
         "commit_bound": true,
-        "commit_blob": "10d64ff7e18389fa67be9b1f5213239bd835b25e",
-        "commit_sha256": "ea9c0b8361e8fb8160673321e36302b66a66f683dc82db9e172b8b090f5266a8"
+        "commit_blob": "95bc223e68b21ba81c95cac9209b8862b063e7a6",
+        "commit_sha256": "7d4c2bc2f1d4a7dcaa5bcf726aae13d68f560b88b35e4138cef502d096eb88cb"
       },
       {
         "path": "CONTACT.md",
@@ -532,11 +532,11 @@
       {
         "path": "MANIFEST.md",
         "repository_path": "sub-libraries/website-content-ops/MANIFEST.md",
-        "sha256": "aeb124f1ac06743cb9a1a6c5cd937f97752547974dfbe499f97d841ac7e9072c",
+        "sha256": "114fd70743bbbe3da0c4c72e891c2c4de3b16c3706a458ab54ae7106f5738de3",
         "git_state": "committed",
         "commit_bound": true,
-        "commit_blob": "bd172f732013a17436373c80fd380fb19a916f88",
-        "commit_sha256": "aeb124f1ac06743cb9a1a6c5cd937f97752547974dfbe499f97d841ac7e9072c"
+        "commit_blob": "1ba57786cd29869742cca878a9f90da1ecd1b6dd",
+        "commit_sha256": "114fd70743bbbe3da0c4c72e891c2c4de3b16c3706a458ab54ae7106f5738de3"
       },
       {
         "path": "MENTAL-MODEL.md",
@@ -577,11 +577,11 @@
       {
         "path": "README.md",
         "repository_path": "sub-libraries/website-content-ops/README.md",
-        "sha256": "3b33330c750a847dec74242a87ff7c66facea7f8c7610a113b27bdfd27516ced",
+        "sha256": "facf85d7be98446e616db7f1eb38e1851d374455289b383df960c5174f83bb30",
         "git_state": "committed",
         "commit_bound": true,
-        "commit_blob": "6fa033e41a15806d543ee8b24a482ebe9e88be64",
-        "commit_sha256": "3b33330c750a847dec74242a87ff7c66facea7f8c7610a113b27bdfd27516ced"
+        "commit_blob": "ead56d440a1a35f72266b829f77a8d62a0ea3af4",
+        "commit_sha256": "facf85d7be98446e616db7f1eb38e1851d374455289b383df960c5174f83bb30"
       },
       {
         "path": "REFERENCES/README.md",
@@ -613,11 +613,11 @@
       {
         "path": "RELEASE.md",
         "repository_path": "sub-libraries/website-content-ops/RELEASE.md",
-        "sha256": "0c9613e116996f554434787aa227ed17f7153a7896856c18ba7319a172cf76ff",
+        "sha256": "f520f44506493dc5c73d44abbdcb1239e1f05a3b25fff250fb38988ca19e159e",
         "git_state": "committed",
         "commit_bound": true,
-        "commit_blob": "32233e7e4653b2d29e7e90fbc9ed3b4e6b41cdd3",
-        "commit_sha256": "0c9613e116996f554434787aa227ed17f7153a7896856c18ba7319a172cf76ff"
+        "commit_blob": "616a8508c09858fb86e3ab97e5c1c38a3c2bf57b",
+        "commit_sha256": "f520f44506493dc5c73d44abbdcb1239e1f05a3b25fff250fb38988ca19e159e"
       },
       {
         "path": "RUNTIME-CONTRACT.json",
@@ -640,11 +640,11 @@
       {
         "path": "SKILL.md",
         "repository_path": "sub-libraries/website-content-ops/SKILL.md",
-        "sha256": "3c3f0fe79fc5382a768ebbc9e542e749081982938dbd04d5b50f4ff48f42e305",
+        "sha256": "c945d4c44dbcb9b252d6a6b9e883081f20760d95cd1741f3d862283b5fa76606",
         "git_state": "committed",
         "commit_bound": true,
-        "commit_blob": "b1f428cfd4f997567b97196686672d5112ffc71a",
-        "commit_sha256": "3c3f0fe79fc5382a768ebbc9e542e749081982938dbd04d5b50f4ff48f42e305"
+        "commit_blob": "435ff966e47138fa832396a39c6ba8f6637ee326",
+        "commit_sha256": "c945d4c44dbcb9b252d6a6b9e883081f20760d95cd1741f3d862283b5fa76606"
       },
       {
         "path": "SOURCES.md",
@@ -793,11 +793,11 @@
       {
         "path": "VERSION.md",
         "repository_path": "sub-libraries/website-content-ops/VERSION.md",
-        "sha256": "a151504ccf7bd5df63931c01314ced32077d21cb3d1b036bd0c22cc0c91ac7e9",
+        "sha256": "1d668caf589f8652a8d6d66def6f4d1a481d084c4728477b76d7dbca353d89dd",
         "git_state": "committed",
         "commit_bound": true,
-        "commit_blob": "a268f619a68adfe1ef644b19e1932ac75b6ce7ad",
-        "commit_sha256": "a151504ccf7bd5df63931c01314ced32077d21cb3d1b036bd0c22cc0c91ac7e9"
+        "commit_blob": "340303ba1ebc79c6dcec5ec05b6c703a90b35943",
+        "commit_sha256": "1d668caf589f8652a8d6d66def6f4d1a481d084c4728477b76d7dbca353d89dd"
       },
       {
         "path": "WORKSPACE-TEMPLATE/00_intake/index.md",
@@ -1080,7 +1080,7 @@
       }
     ]
   },
-  "content_digest": "f95f60d11f2bc13b3e144c123938618384e103f250cd77ce3a3ebc9aedc31eeb",
+  "content_digest": "8ed53fa87039695e4b475ce19bc0d47071ed0bc8f36a113f8f825d3e1e638e34",
   "includes": [
     "AGENTS.md",
     "LICENSE",
@@ -1165,7 +1165,7 @@
     "*.wav",
     "**/*.wav"
   ],
-  "generated_at": "2026-07-30T06:12:41.099Z",
+  "generated_at": "2026-07-30T06:24:36.106Z",
   "files": [
     ".gitignore",
     "ADAPTERS/README.md",
